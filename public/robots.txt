@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nails-for-you-demo.workers.dev/sitemap.xml
